@@ -30,7 +30,7 @@ The pilot does not establish incremental cross-stock predictability or a preferr
 
 ## Status
 
-Extended draft prepared for FMF200. Code and reproducibility materials are not yet published in this repository. No raw exchange data are distributed here.
+Ongoing research in financial market microstructure and statistical learning. The pilot source code and [reproduction instructions](REPRODUCING.md) are available here. Raw and derived exchange data are not distributed in this repository.
 
 ## References
 
